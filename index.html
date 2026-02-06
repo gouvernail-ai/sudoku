@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sudoku</h1>
+        </header>
+
+        <div class="game-info">
+            <div class="difficulty-select">
+                <button class="difficulty-btn active" data-difficulty="easy">Easy</button>
+                <button class="difficulty-btn" data-difficulty="medium">Medium</button>
+                <button class="difficulty-btn" data-difficulty="hard">Hard</button>
+            </div>
+            <button class="new-game-btn">New Game</button>
+        </div>
+
+        <div class="sudoku-board" id="sudokuBoard"></div>
+
+        <div class="controls">
+            <button class="control-btn" id="checkBtn">Check Solution</button>
+            <button class="control-btn" id="hintBtn">Hint</button>
+            <button class="control-btn" id="clearBtn">Clear Cell</button>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="sudoku.js"></script>
+</body>
+</html>
